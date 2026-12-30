@@ -26,6 +26,8 @@ I made this because my tiny11 USB booted on a Surface Pro 4, but nothing respond
 6. Copy the new ISO to a Ventoy USB, or write it to a USB with Rufus.
 7. With the Surface off, hold **Volume Down**, press and release **Power**, and let go of Volume Down at the logo.
 
+![sp4stitcher running in PowerShell](images/script.png)
+
 To skip the file windows, pass both paths:
 
 ```powershell
