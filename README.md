@@ -68,8 +68,6 @@ On the setup screens, the keyboard, trackpad, and touch all worked, and setup co
 
 ![Windows connected to Wi-Fi, with the network names covered](images/wifi.jpg)
 
-![The Start menu open on the Surface](images/start-menu.jpg)
-
 ## Good to know
 
 - **It's only for the Surface Pro 4.** Other Surface models need their own drivers.

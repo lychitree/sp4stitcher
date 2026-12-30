@@ -2,44 +2,15 @@
 
 <#
 .SYNOPSIS
-    Adds Microsoft's Surface Pro 4 drivers to a Windows 10 or 11 ISO, so the
-    keyboard, trackpad, and touch have drivers during Windows setup.
-
-.DESCRIPTION
-    A Windows ISO holds two copies of Windows, and drivers in one do not help
-    the other:
-
-      boot.wim     runs the setup screens    gets input-related drivers only
-      install.wim  the Windows it installs   gets every driver except firmware
-
-    Two windows ask for the ISO to use and where to save the new one. The
-    original ISO is never changed. Temporary files are deleted at the end, and
-    anything left by a run that was closed partway is deleted by the next one.
-
-    Downloads, both from Microsoft: the Surface Pro 4 driver package (signature
-    checked) and the oscdimg ISO tool (SHA-256 checked).
-
+    Adds Surface Pro 4 drivers to a Windows 10 or 11 ISO. See the README for details.
 .PARAMETER Iso
     The Windows ISO to add drivers to. Asks if left out.
-
 .PARAMETER Out
-    Where to save the new ISO: a file or a folder. Asks if left out.
-    With both -Iso and -Out there are no windows to click.
-
+    Where to save the new ISO. Asks if left out.
 .PARAMETER Work
     Folder for downloads and temporary files. Must be on an NTFS drive.
-
 .PARAMETER Elevated
-    Set by the script when it reopens itself as administrator. Not for you.
-
-.EXAMPLE
-    powershell -ExecutionPolicy Bypass -File .\sp4stitcher.ps1
-
-.EXAMPLE
-    powershell -ExecutionPolicy Bypass -File .\sp4stitcher.ps1 -Iso C:\in.iso -Out E:\out.iso
-
-.LINK
-    https://www.microsoft.com/en-us/download/details.aspx?id=49498
+    Used by the script itself when it reopens as administrator.
 #>
 param(
     [string]$Iso,
