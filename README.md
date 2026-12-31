@@ -9,7 +9,7 @@ I made this because my tiny11 USB booted on a Surface Pro 4, but nothing respond
 ## What you need
 
 - A PC running Windows 10 or 11
-- A 64-bit (x64) Windows ISO, version 1903 or newer
+- A 64-bit (x64) Windows ISO, version 1903 or newer (Tested with tiny11 and Classic7)
 - About 35 GB free on `C:`, or more if you save the new ISO there too
 - A USB drive to boot from, set up with [Ventoy](https://www.ventoy.net) or [Rufus](https://rufus.ie)
 
