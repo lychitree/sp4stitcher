@@ -24,7 +24,7 @@ I made this because my tiny11 USB booted on a Surface Pro 4, but nothing respond
 4. Pick your Windows ISO, then choose where to save the new one.
 5. Wait for "Done. Your new ISO is ready." Mine took about 10 minutes.
 6. Copy the new ISO to a Ventoy USB, or write it to a USB with Rufus.
-7. With the Surface off, hold **Volume Down**, press and release **Power**, and let go of Volume Down at the logo.
+7. Boot from USB
 
 ![sp4stitcher running in PowerShell](images/script.png)
 
