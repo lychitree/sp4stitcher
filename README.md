@@ -58,6 +58,7 @@ Both are kept in `C:\sp4`, so later runs don't download them again. Your origina
 
 - Surface Pro 4 with a Type Cover
 - tiny11 (Windows 11 Pro), booted from Ventoy
+- Classic7 (Windows 10 LTSC IoT), booted from Ventoy
 - ISO built on a Windows 10 PC
 
 On the setup screens, the keyboard, trackpad, and touch all worked, and setup could see the internal drive. I then installed Windows from that ISO. At the desktop, Wi-Fi was already working.
