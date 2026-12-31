@@ -70,15 +70,7 @@ On the setup screens, the keyboard, trackpad, and touch all worked, and setup co
 
 ![Windows connected to Wi-Fi, with the network names covered](images/wifi.jpg)
 
-## Good to know
-
-- **It's only for the Surface Pro 4.** Other Surface models need their own drivers.
-- **Tiny11 Core probably won't work,** because it removes the parts of Windows needed to add drivers.
-- **The graphics driver isn't added to setup,** since input works without it. The installed Windows does get it.
-- **I don't know which driver fixes the input.** The script adds the whole set of input-related ones.
-- **If a run fails, you start over.** The next run deletes anything the last one left behind.
-
-If it stops, open an issue with the red text and the lines under it.
+If the script stops, open an issue with the red text and the lines under it.
 
 ## Credits
 
